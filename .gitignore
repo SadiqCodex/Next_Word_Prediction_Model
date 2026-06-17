@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Environment Variables
+.env
+
+# TensorFlow Checkpoints
+checkpoint
+*.ckpt
+*.index
+*.data-00000-of-00001
+
+# Model Training Artifacts
+logs/
+tensorboard_logs/
